@@ -43,16 +43,6 @@ My contributions included:
 - Building API endpoints to connect the React frontend with the database.
 - Supporting data management, retrieval, and report card generation workflows.
 
-### [CanoRock: Sounding Rocket Telemetry](https://github.com/elizabethszent/CanoRock)
-
-**C++ | Python | Embedded Systems | Data Visualization**
-
-Participated in the Canada–Norway Student Sounding Rocket Exchange Program at Andøya Space Center in Norway.
-
-- Developed embedded C++ software for sensor acquisition and hardware communication.
-- Worked with microcontrollers and sensor interfaces.
-- Built Python tools for real-time telemetry processing and sensor data analysis.
-- Supported trajectory visualization and control-room monitoring.
 
 ### [Virtual Self-Checkout System](https://github.com/elizabethszent/Seng300-project2)
 
